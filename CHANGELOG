@@ -1,6 +1,14 @@
 Changelog
 =========
 
+v0.0.11 (2026-12-21)
+--------------------
+
+#. Import MutableSequence and MutableMapping from collections.abc, so IPAString and Mapper work on Python 3.10 and later
+#. ipapy.__version__ now matches the package version
+#. Updated the IPAChar equality test for the operators added in v0.0.10
+
+
 v0.0.10 (2019-05-05)
 -------------------
 
