@@ -13,7 +13,7 @@ Kirshenbaum and ARPABET ASCII notations.
 ipa3 is a maintained fork of [ipapy](https://github.com/pettarin/ipapy) by Alberto
 Pettarin. It runs on Python 3.10 and later and has no dependencies.
 
-**Documentation:** <https://prestonhager.github.io/ipapy/>
+**Documentation:** <https://prestonhager.com/ipapy/>
 
 ## Install
 
@@ -57,12 +57,12 @@ $ ipa3 u2a "eʧiu" --separator " "
 EH CH IH UW
 ```
 
-See the [guide](https://prestonhager.github.io/ipapy/guide/ipachar/) for the full tour.
+See the [guide](https://prestonhager.com/ipapy/guide/ipachar/) for the full tour.
 
 ## Coming from ipapy?
 
 Install `ipa3` instead of `ipapy` and change `ipapy` to `ipa3` in your imports. Nothing
-else is renamed. The [migration guide](https://prestonhager.github.io/ipapy/migrating/)
+else is renamed. The [migration guide](https://prestonhager.com/ipapy/migrating/)
 lists the behaviour changes since ipapy 0.0.9.
 
 ## Development
