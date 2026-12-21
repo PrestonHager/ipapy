@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipa3"
+dynamic = ["version"]
+description = "Work with International Phonetic Alphabet (IPA) strings in Python"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Alberto Pettarin" },
+    { name = "Preston Hager" },
+]
+maintainers = [
+    { name = "Preston Hager" },
+]
+keywords = [
+    "IPA",
+    "International Phonetic Alphabet",
+    "ASCII IPA",
+    "Kirshenbaum",
+    "ARPABET",
+    "phonetics",
+    "linguistics",
+    "Unicode",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+docs = [
+    "mkdocs>=1.6",
+    "mkdocs-material>=9.5",
+    "mkdocstrings[python]>=0.26",
+]
+
+[project.scripts]
+ipa3 = "ipa3.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/PrestonHager/ipapy"
+Documentation = "https://prestonhager.github.io/ipapy/"
+Source = "https://github.com/PrestonHager/ipapy"
+Issues = "https://github.com/PrestonHager/ipapy/issues"
+Changelog = "https://github.com/PrestonHager/ipapy/blob/main/CHANGELOG.md"
+"Original project" = "https://github.com/pettarin/ipapy"
+
+[tool.setuptools.dynamic]
+version = { attr = "ipa3.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["ipa3*"]
+exclude = ["ipa3.tests*"]
+
+[tool.setuptools.package-data]
+"ipa3.data" = ["*.dat"]
+
+[tool.pytest.ini_options]
+testpaths = ["ipa3/tests"]
