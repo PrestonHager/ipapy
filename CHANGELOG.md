@@ -1,10 +1,10 @@
 # Changelog
 
-## v0.1.0 (unreleased)
+## v0.1.0 (2026-12-21)
 
 The package is now **ipa3**, a maintained fork of
 [ipapy](https://github.com/pettarin/ipapy). See
-[Migrating from ipapy](https://prestonhager.github.io/ipapy/migrating/).
+[Migrating from ipapy](https://prestonhager.com/ipapy/migrating/).
 
 - Renamed the PyPI package and the import from `ipapy` to `ipa3`, and the command line tool to `ipa3`
 - Fixed `IPAChar` objects being unhashable since v0.0.10, so they work in sets and as dict keys again

@@ -59,7 +59,7 @@ ipa3 = "ipa3.__main__:main"
 
 [project.urls]
 Homepage = "https://github.com/PrestonHager/ipapy"
-Documentation = "https://prestonhager.github.io/ipapy/"
+Documentation = "https://prestonhager.com/ipapy/"
 Source = "https://github.com/PrestonHager/ipapy"
 Issues = "https://github.com/PrestonHager/ipapy/issues"
 Changelog = "https://github.com/PrestonHager/ipapy/blob/main/CHANGELOG.md"

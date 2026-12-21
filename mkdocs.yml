@@ -1,6 +1,6 @@
 site_name: ipa3
 site_description: Work with International Phonetic Alphabet (IPA) strings in Python
-site_url: https://prestonhager.github.io/ipapy/
+site_url: https://prestonhager.com/ipapy/
 repo_url: https://github.com/PrestonHager/ipapy
 repo_name: PrestonHager/ipapy
 edit_uri: edit/main/docs/
