@@ -13,14 +13,14 @@ __copyright__ = "Copyright 2016, Alberto Pettarin (www.albertopettarin.it)"
 __license__ = "MIT"
 __email__ = "alberto@albertopettarin.it"
 
-__version__ = "0.0.10"
+__version__ = "0.0.11"
 __status__ = "Production"
 
 setup(
     name="ipapy",
     packages=["ipapy", "ipapy.data"],
     package_data={"ipapy.data": ["*.dat"]},
-    version="0.0.10",
+    version="0.0.11",
     description="ipapy is a Python module to work with IPA strings",
     author="Alberto Pettarin",
     author_email="alberto@albertopettarin.it",
@@ -61,6 +61,8 @@ setup(
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
         "Topic :: Documentation",
         "Topic :: Education",
         "Topic :: Education :: Computer Aided Instruction (CAI)",

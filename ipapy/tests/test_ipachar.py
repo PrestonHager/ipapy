@@ -201,7 +201,11 @@ class TestIPAChar(unittest.TestCase):
     def test_equal(self):
         c1 = IPAChar(name=u"generic IPAChar", descriptors=u"consonant")
         c2 = IPAChar(name=u"generic IPAChar", descriptors=u"consonant")
-        self.assertFalse(c1 == c2)
+        c3 = IPAChar(name=u"generic IPAChar", descriptors=u"vowel")
+        self.assertTrue(c1 == c2)
+        self.assertFalse(c1 != c2)
+        self.assertFalse(c1 == c3)
+        self.assertTrue(c1 != c3)
 
     def test_is_equivalent(self):
         c1 = IPAChar(name=u"generic IPAChar", descriptors=u"consonant")

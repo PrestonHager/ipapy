@@ -4,7 +4,7 @@ ipapy
 **ipapy** is a Python module to work with International Phonetic
 Alphabet (IPA) strings.
 
--  Version: 0.0.9
+-  Version: 0.0.11
 -  Date: 2019-05-05
 -  Developer: `Alberto Pettarin <http://www.albertopettarin.it/>`__
 -  License: the MIT License (MIT)

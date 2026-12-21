@@ -20,7 +20,7 @@ __copyright__ = "Copyright 2016-2019, Alberto Pettarin (www.albertopettarin.it)"
 __license__ = "MIT"
 __email__ = "alberto@albertopettarin.it"
 
-__version__ = "0.0.9"
+__version__ = "0.0.11"
 __status__ = "Production"
 
 def split_using_dictionary(string, dictionary, max_key_length, single_char_parsing=False):
